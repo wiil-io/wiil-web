@@ -1,0 +1,48 @@
+{
+  "name": "wiil-web",
+  "version": "0.0.1",
+  "description": "Browser SDK for WIIL Platform - OTT chat and voice widget integration",
+  "license": "MIT",
+  "author": "WIIL",
+  "homepage": "https://console.wiil.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wiil-io/wiil-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wiil-io/wiil-web/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^4.0.18"
+  },
+  "keywords": [
+    "wiil",
+    "wiil-platform",
+    "wiil-sdk",
+    "browser",
+    "widget",
+    "chat",
+    "voice",
+    "ott",
+    "websocket",
+    "real-time",
+    "typescript"
+  ]
+}
