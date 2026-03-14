@@ -23,6 +23,8 @@
     "watch": "tsc --watch",
     "test": "vitest",
     "test:coverage": "vitest --coverage",
+    "tag:bash": "bash ./scripts/tag-script.sh",
+    "git:commit": "bash ./scripts/commit-script.sh",
     "prepare": "npm run build"
   },
   "dependencies": {
